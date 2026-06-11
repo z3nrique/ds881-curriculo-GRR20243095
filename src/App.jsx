@@ -45,14 +45,14 @@ function App() {
         </section>
 
         <section className="resume-section">
-          <h2>FORMACAO</h2>
+          <h2>FORMAÇÃO</h2>
           {resume.education.map((item) => (
             <p key={item}>{item}</p>
           ))}
         </section>
 
         <section className="resume-section">
-          <h2>QUALIFICACOES</h2>
+          <h2>QUALIFICAÇÕES</h2>
           <ul>
             {resume.qualifications.map((item) => (
               <li key={item}>{item}</li>
