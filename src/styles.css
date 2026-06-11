@@ -69,14 +69,12 @@ body {
   width: 92px;
   height: 92px;
   border-radius: 999px;
-  border: 1px solid #bbbbbb;
   display: grid;
   place-items: center;
   font-size: 0.8rem;
   color: #777777;
-  background: #f4f4f4;
+  background: transparent;
   text-align: center;
-  padding: 8px;
   overflow: hidden;
 }
 
@@ -85,6 +83,7 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
+  border-radius: 999px;
 }
 
 .resume-contact {
